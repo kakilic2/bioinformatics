@@ -1,0 +1,37 @@
+Assuming unrestricted shared filesystem usage.
+host: MacBookAir.home
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job                  count
+-----------------  -------
+all                      1
+calculate_metrics        1
+total                    2
+
+Select jobs to execute...
+Execute 1 jobs...
+[Sun Mar  8 16:33:07 2026]
+localrule calculate_metrics:
+    input: data/barcode77.fastq.gz
+    output: results/read_metrics.csv
+    jobid: 1
+    reason: Missing output files: results/read_metrics.csv
+    resources: tmpdir=/var/folders/7t/_68xqm3n351fgygs1khf8mp80000gn/T
+[Sun Mar  8 16:33:15 2026]
+Finished jobid: 1 (Rule: calculate_metrics)
+1 of 2 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Sun Mar  8 16:33:15 2026]
+localrule all:
+    input: results/read_metrics.csv
+    jobid: 0
+    reason: Input files updated by another job: results/read_metrics.csv
+    resources: tmpdir=/var/folders/7t/_68xqm3n351fgygs1khf8mp80000gn/T
+[Sun Mar  8 16:33:15 2026]
+Finished jobid: 0 (Rule: all)
+2 of 2 steps (100%) done
+Complete log(s): /Users/kaderkilic/Desktop/mini-bioinformatics-pipeline/.snakemake/log/2026-03-08T163307.661407.snakemake.log

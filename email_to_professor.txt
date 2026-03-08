@@ -1,0 +1,11 @@
+Dear Professor Kılıç,
+I have completed the initial quality control pipeline for the raw long-read sequencing data you provided.
+Overall, the data shows an average GC content of approximately 53% with a normal distribution. The mean read 
+quality score is around 17.9, but the distribution reveals a significant portion of reads with low-quality 
+scores that could impact downstream steps. Most critically, the read lengths are highly fragmented and much
+shorter than expected for long-read technology; while a few reads reach up to 700,000 base pairs, the average 
+length is only about 1,038 base pairs with a median of 547 base pairs. Based on these findings, I do not recommend 
+proceeding directly to full alignment at this stage. Instead, we should perform strict filtering and trimming to 
+remove the extremely short and low-quality reads first, and it might also be worth checking the sample preparation 
+process to understand the cause of this severe fragmentation before moving forward.
+Best regards,
